@@ -1,1 +1,160 @@
 
+<!DOCTYPE html>
+<html lang="ht">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GoMarket | Tout sa ou bezwen</title>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #f4f7f4;
+      color: #111;
+    }
+    header {
+      background: #050505;
+      padding: 12px 5%;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+    .logo {
+      width: 170px;
+      max-height: 75px;
+      object-fit: contain;
+    }
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin: 8px;
+      font-weight: bold;
+    }
+    .hero {
+      width: 100%;
+      display: block;
+    }
+    .hero img {
+      width: 100%;
+      display: block;
+      object-fit: cover;
+    }
+    .welcome {
+      text-align: center;
+      padding: 30px 15px;
+    }
+    .welcome h1 {
+      color: #079b25;
+      font-size: 30px;
+    }
+    .welcome p {
+      font-size: 18px;
+    }
+    .search {
+      display: flex;
+      max-width: 600px;
+      margin: 20px auto;
+      gap: 8px;
+    }
+    .search input {
+      flex: 1;
+      min-width: 0;
+      padding: 14px;
+      border: 1px solid #ccc;
+      border-radius: 8px;
+    }
+    .search button {
+      background: #079b25;
+      color: white;
+      border: 0;
+      border-radius: 8px;
+      padding: 14px 20px;
+      font-weight: bold;
+    }
+    .categories {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 12px;
+      padding: 20px;
+    }
+    .category {
+      background: white;
+      padding: 18px;
+      border-radius: 10px;
+      font-weight: bold;
+      box-shadow: 0 2px 8px #ddd;
+    }
+    footer {
+      background: #050505;
+      color: white;
+      text-align: center;
+      padding: 25px;
+    }
+    @media(max-width:600px) {
+      header { justify-content: center; }
+      nav { text-align: center; }
+      nav a { display: inline-block; font-size: 14px; }
+      .logo { width: 140px; }
+      .welcome h1 { font-size: 24px; }
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <img class="logo" src="gomarket-logo.png" alt="GoMarket Logo">
+  <nav>
+    <a href="#">Akèy</a>
+    <a href="#kategori">Kategori</a>
+    <a href="#pwodwi">Pwodwi</a>
+    <a href="#kontak">Kontakte nou</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <img src="gomarket-cover.jpg" alt="Byenveni sou GoMarket">
+</section>
+
+<section class="welcome">
+  <h1>Byenveni sou GoMarket!</h1>
+  <p>Tout sa ou bezwen, yon sèl kote!</p>
+  <p>Achte • Vann • Ekonomize</p>
+
+  <div class="search">
+    <input type="search" placeholder="Ki sa w ap chèche jodi a?">
+    <button type="button">Chèche</button>
+  </div>
+</section>
+
+<section id="kategori">
+  <h2 style="text-align:center">Kategori nou yo</h2>
+  <div class="categories">
+    <div class="category">📱 Elektwonik</div>
+    <div class="category">👕 Rad</div>
+    <div class="category">👟 Soulye</div>
+    <div class="category">🏠 Kay</div>
+    <div class="category">💄 Bote</div>
+    <div class="category">🧸 Timoun</div>
+    <div class="category">🛒 Makèt</div>
+    <div class="category">⚽ Espò</div>
+  </div>
+</section>
+
+<section id="pwodwi" class="welcome">
+  <h2>Pwodwi yo ap vini!</h2>
+  <p>GoMarket ap prepare yon bèl eksperyans acha pou ou.</p>
+</section>
+
+<footer id="kontak">
+  <h2>GoMarket</h2>
+  <p>Tout sa ou bezwen, yon sèl kote!</p>
+  <p>Ayiti ak Dyaspora</p>
+</footer>
+
+</body>
+</html>
+
